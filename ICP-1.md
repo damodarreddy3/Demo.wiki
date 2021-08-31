@@ -1,4 +1,8 @@
 # ICP
+## course name: web and mobile application
+## Instructor name: Yeruva, Vijaya Kumari
+## coordinator name: yugyung lee 
+ 
 ## as the part of the first ICP below tasks are performed
 
 1.show weather web storm installed in your pc.
