@@ -45,11 +45,12 @@ making pull request
 ![11](https://github.com/damodarreddy3/Demo/blob/main/documentation/11.jpg)
 
 8.Create an issue and describe your pull request
-An issue has been opened and a pull request has been described. 
+An issue has been opened and a pull request has been described.
+![12](https://github.com/damodarreddy3/Demo/blob/main/documentation/12.jpg) 
 
 
 9.Sync both local repositories with the source and documentation folders with the remote repository.
-
+![13](https://github.com/damodarreddy3/Demo/blob/main/documentation/13.jpg)
 
 10.Fork any existing repository (Ex: https://github.com/angular/angular)
 I have forked the example repository provided.
