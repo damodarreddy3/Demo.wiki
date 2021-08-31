@@ -27,7 +27,8 @@ took all the screen shots tasks of icp1 and placed in the documentation folder
 4.Create an HTML document named "index.html" and place it in the source folder
 
 I have created an HTML page named "index.html" and placed it in source folder.
-![7](https://github.com/damodarreddy3/Demo/blob/main/documentation/7_1.jpg)
+
+![q7](https://github.com/damodarreddy3/Demo/blob/main/documentation/7.jpg)
 
 
 5.Write about your repository in README.md file
