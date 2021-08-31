@@ -33,6 +33,7 @@ I have created an HTML page named "index.html" and placed it in source folder.
 5.Write about your repository in README.md file
 
 Below is the screenshot of the readme file which describes in brief about the ICP.
+![8](https://github.com/damodarreddy3/Demo/blob/main/documentation/8-1.jpg)
 
 
 6.Create a wiki page for your first ICP(Web_ICP1) and explain what you did in your first ICP (use the screenshots took in step3) 
