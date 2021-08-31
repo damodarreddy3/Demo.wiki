@@ -38,6 +38,24 @@ Below is the screenshot of the readme file which describes in brief about the IC
 I have created Wiki page and described in detail about the ICP1 and named it as Web_ICP1
 
 
+7.Create a branch for your repo and make a pull request
+Creating a branch
+![10](https://github.com/damodarreddy3/Demo/blob/main/documentation/10.jpg)
+making pull request
+![11](https://github.com/damodarreddy3/Demo/blob/main/documentation/11.jpg)
+
+8.Create an issue and describe your pull request
+An issue has been opened and a pull request has been described. 
+
+
+9.Sync both local repositories with the source and documentation folders with the remote repository.
+
+
+10.Fork any existing repository (Ex: https://github.com/angular/angular)
+I have forked the example repository provided.
+![14](https://github.com/damodarreddy3/Demo/blob/main/documentation/14.jpg)
+
+
 
  
  
