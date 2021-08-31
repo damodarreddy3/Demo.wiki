@@ -38,6 +38,7 @@ Below is the screenshot of the readme file which describes in brief about the IC
 
 6.Create a wiki page for your first ICP(Web_ICP1) and explain what you did in your first ICP (use the screenshots took in step3) 
 I have created Wiki page and described in detail about the ICP1 and named it as Web_ICP1
+![9](https://github.com/damodarreddy3/Demo/blob/main/documentation/9-1.jpg)
 
 
 7.Create a branch for your repo and make a pull request
