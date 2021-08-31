@@ -19,6 +19,26 @@ cloning into local machine
 creation of documentation and source folders
 ![5](https://github.com/damodarreddy3/Demo/blob/main/documentation/5.jpg)
 
+3.Take screenshots of a repository creation and put them in the documentation folder in the local repository, and sync it to the remote repository 
+
+took all the screen shots tasks of icp1 and placed in the documentation folder
+![6](https://github.com/damodarreddy3/Demo/blob/main/documentation/6.jpg)
+
+4.Create an HTML document named "index.html" and place it in the source folder
+
+I have created an HTML page named "index.html" and placed it in source folder.
+
+
+5.Write about your repository in README.md file
+
+Below is the screenshot of the readme file which describes in brief about the ICP.
+
+
+6.Create a wiki page for your first ICP(Web_ICP1) and explain what you did in your first ICP (use the screenshots took in step3) 
+I have created Wiki page and described in detail about the ICP1 and named it as Web_ICP1
+
+
+
  
  
 
