@@ -50,6 +50,7 @@ making pull request
 ![11](https://github.com/damodarreddy3/Demo/blob/main/documentation/11_1.jpg)
 
 8.Create an issue and describe your pull request
+
 An issue has been opened and a pull request has been described.
 ![12](https://github.com/damodarreddy3/Demo/blob/main/documentation/12.jpg) 
 
