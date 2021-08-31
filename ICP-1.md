@@ -58,6 +58,7 @@ An issue has been opened and a pull request has been described.
 ![13](https://github.com/damodarreddy3/Demo/blob/main/documentation/13.jpg)
 
 10.Fork any existing repository (Ex: https://github.com/angular/angular)
+
 I have forked the example repository provided.
 ![14](https://github.com/damodarreddy3/Demo/blob/main/documentation/14.jpg)
 
